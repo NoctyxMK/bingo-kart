@@ -1,0 +1,81 @@
+.objective {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: center;
+
+    width: 150px;
+    height: 150px;
+    padding: 10px 8px;
+    gap: 5px;
+    border-radius: 20px;
+
+    box-sizing: border-box;
+    overflow: hidden;
+    
+
+    background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.22) 0%,
+        transparent 18%
+    ), var(--objective-color);
+
+    border: 2px solid rgba(255, 255, 255, 0.15);
+
+    box-shadow:
+        inset 0 4px 5px rgba(255, 255, 255, 0.25),
+        inset 0 -5px 8px rgba(0, 0, 0, 0.12),
+        0 8px 18px rgba(0, 0, 0, 0.22);
+
+    font-family: inherit;
+    font-weight: 800;
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.objective:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        inset 0 4px 5px rgba(255, 255, 255, 0.25),
+        inset 0 -5px 8px rgba(0, 0, 0, 0.12),
+        0 12px 22px rgba(0, 0, 0, 0.28);
+}
+
+.objective img {
+    width: 100%;
+    height: 70px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.objective p {
+    margin: 0;
+    padding: 0 3px;
+    color: var(--text-color);
+    font-size: 16px;
+    line-height: 1.25;
+    font-weight: 900;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .objective {
+        width: 150px;
+        height: 150px;
+        padding: 10px 8px;
+        gap: 5px;
+        border-radius: 20px;
+    }
+
+    .objective img {
+        height: 70px;
+    }
+
+    .objective p {
+        font-size: 16px;
+    }
+}

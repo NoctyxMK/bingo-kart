@@ -1,0 +1,236 @@
+.home_page {
+    display: flex;
+    flex-direction: column;
+    gap: 0;                   
+    margin: 0 10% 80px;
+}
+
+.home_page > section {
+    padding: 48px 0;
+}
+
+.home_page > section + section {
+    border-top: 1px solid var(--primary-color);
+}
+
+.home_page h2 {
+    margin: 0 0 24px;
+    font-size: 1.8rem;
+    color: var(--text-color);
+}
+
+.home_page h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    margin-top: 8px;
+    border-radius: 999px;
+    background-image: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+}
+
+.hero {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.hero h1 {
+    margin: 0 0 12px;
+    font-size: 2.8rem;
+    color: var(--text-color);
+}
+
+.hero h1 span {
+    color: var(--secondary-color);
+}
+
+.hero_subtitle {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+}
+
+.overview {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.overview_list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.overview_list li {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.overview_list p {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--text-color);
+}
+
+.overview_list b {
+    color: var(--secondary-color);
+    font-weight: 600;
+}
+
+.overview_icon {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    color: var(--secondary-color);
+    stroke-width: 1.75;
+}
+
+.overview_list .big {
+    font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1;
+    text-shadow: 2px 2px 0 var(--primary-color);  
+}
+
+.overview_visual {
+    min-height: 240px;
+}
+
+@media (max-width: 800px) {
+    .overview {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+.dashboard_grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.select_grid {
+    display: contents;   
+}
+
+
+.create_grid {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    min-height: 240px;
+    overflow: hidden;
+    text-align: center;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.create_grid:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.16);
+}
+
+.create_preview {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--background-color);
+    background-image:
+        linear-gradient(var(--primary-color) 2px, transparent 2px),
+        linear-gradient(90deg, var(--primary-color) 2px, transparent 2px);
+    background-size: 40px 40px;
+}
+
+.create_plus {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    font-size: 2rem;
+    line-height: 1;
+    color: var(--text-color-white);
+    background: var(--secondary-color);
+    border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.create_btn_container {
+    padding: 16px;
+}
+
+.create_btn {
+    width: 100%;
+    padding: 12px;
+    font: inherit;
+    font-weight: bold;
+    color: var(--text-color-white);
+    background-image: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.create_btn:hover {
+    opacity: 85%;
+}
+
+
+.steps {
+    display: flex;
+    flex-direction: column;
+}
+
+.step{
+
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    margin-bottom: 12px;
+
+}
+
+.step_title {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.step_title h3 {
+
+    margin: 0;
+    justify-content: center;
+    align-content: center;
+    font-size: 1.2rem;
+   
+
+}
+
+.step_num{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 6px 15px 6px 15px;
+    background: var(--secondary-color);
+    border-radius: 8px;
+    color: var(--text-color-white);
+    
+
+}
+
+.step p {
+    font-size: 1.15rem;
+    color: var(--text-color);
+}

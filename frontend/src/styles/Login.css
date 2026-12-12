@@ -1,0 +1,105 @@
+.login_title {
+    color: var(--text-color);
+    font-weight: 700;
+    margin: 0 0 30px;
+}
+
+.login {
+    --card-bg: #fff;                  
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 30px 20px;
+    background: var(--card-bg);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.form_login {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: 0 auto;
+    gap: 24px;
+}
+
+.field {
+    position: relative;
+}
+
+.form_login label {
+    position: absolute;
+    top: -9px;
+    left: 12px;
+    padding: 0 6px;
+    background: var(--card-bg);
+    font-size: 0.8rem;
+    color: #757575;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.form_input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 12px;
+    font: inherit;
+    color: var(--text-color);
+    background: transparent;
+    border: 1px solid #bdbdbd;
+    border-radius: 6px;
+    outline: none;
+}
+
+.field:focus-within label {
+    color: var(--secondary-color);
+}
+
+.field:focus-within .form_input {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 1px var(--secondary-color);
+}
+
+.submit_btn {
+    background-image: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    font-family: inherit;
+    font-weight: bold;
+    padding: 14px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 999px;
+    color: var(--text-color-white);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    font-size: 16px;
+}
+
+.submit_btn:hover {
+    cursor: pointer;
+    opacity: 85%;
+}
+
+.register a {
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.register a:hover {
+    cursor: pointer;
+    color: var(--secondary-color);
+}
+
+.forgot {
+    align-self: flex-end;
+    margin-top: -18px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.forgot:hover {
+    color: var(--secondary-color);
+    cursor: pointer;
+}

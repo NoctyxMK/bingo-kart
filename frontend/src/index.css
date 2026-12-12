@@ -1,4 +1,25 @@
 :root {
+
+  --primary-color: #546ec3;
+  --background-color: #FFF8E9; /*#C4FFF9*/
+  --secondary-color: #68B7C9;
+  --text-color: #1F2937; /*1F2937*/
+  --text-color-white: #fbfbfe;
+  background: var(--background-color);
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  
+}
+
+
+
+body {
+  margin: 0;
+}
+
+/*
+:root {
   --text: #6b6375;
   --text-h: #08060d;
   --bg: #fff;
@@ -109,3 +130,4 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+*/
